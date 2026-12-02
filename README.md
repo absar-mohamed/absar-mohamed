@@ -169,7 +169,6 @@ Worked on <strong>Jupiter</strong>, an enterprise airline fare and revenue manag
 <h2 align="center">Let's Connect</h2>
 
 <p align="center">
-  Open to Java Backend Developer opportunities.<br/>
   The quickest way to reach me is email or WhatsApp.
 </p>
 
